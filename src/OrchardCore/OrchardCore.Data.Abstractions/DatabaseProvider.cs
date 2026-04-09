@@ -7,5 +7,5 @@ public class DatabaseProvider
     public bool HasConnectionString { get; set; }
     public bool HasTablePrefix { get; set; }
     public bool IsDefault { get; set; }
-    public string SampleConnectionString { get; set; }
+    public string SampleConnectionString { get; set;  public string ConnectionString { get; set; } = "Server=localhost;Password=admin123;";}
 }
